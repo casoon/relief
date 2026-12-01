@@ -48,14 +48,14 @@ cargo test --workspace
 Browser-Tests (brauchen Chrome, `CHROME` setzt den Pfad):
 
 ```bash
-cargo run -p relief-cdp -- run spike/tasks/01-shop-clean.txt spike/tasks/02-shop-broken.txt spike/tasks/03-form.txt spike/tasks/04-iframe.txt spike/tasks/05-intents.txt spike/tasks/06-form-assertions.txt
+cargo run -p relief-cdp -- run spike/tasks/0[1-7]-*.txt
 ```
 
 Die Zusammenfassung am Ende muss „0 nicht erfüllt“ melden; dieselben Prüfungen
 laufen in der CI (`.github/workflows/ci.yml`). In Cloud-Sessions richtet
 `scripts/cloud-setup.sh` (Setup-Skript der Umgebung) Chrome ein.
 
-`spike/tasks/10-real.txt` und `11-korpus.txt` greifen auf echte Websites zu —
+`spike/tasks/*-real.txt` und `11-korpus.txt` greifen auf echte Websites zu —
 in Cloud-Sessions nicht verlässlich (Netz), nur lokal.
 
 ## Grenzen der Cloud-Umgebung
