@@ -9,6 +9,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'Relief',
+      casoon: { path: '/barrierefreiheit/', label: 'Barrierefreiheit' },
       description:
         'Research browser built on Chromium that understands web pages through the accessibility tree and adapts operation to people’s abilities.',
       tagline: 'Accessibility-tree research browser',
